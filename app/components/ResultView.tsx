@@ -157,4 +157,3 @@ export default function ResultView({ result }: ResultViewProps) {
     </section>
   );
 }
-
